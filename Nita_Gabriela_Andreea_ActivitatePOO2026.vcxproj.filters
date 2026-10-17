@@ -27,6 +27,9 @@
     <ClCompile Include="clasaHotel.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="clasaHotel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="clasaA.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
