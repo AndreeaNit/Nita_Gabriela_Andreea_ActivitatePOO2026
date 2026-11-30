@@ -1,3 +1,7 @@
+
+
+/*
+
 #define _CRT_SECURE_NO_WARNINGS
 #include<iostream>
 #include<string.h>
@@ -233,3 +237,5 @@ int main()
 	return 0;
 	//la operatorii ==, << si >> dezaloc memoria pentru a nu avea memory leaks
 }
+
+*/

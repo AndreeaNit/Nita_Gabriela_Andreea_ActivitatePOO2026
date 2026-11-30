@@ -123,6 +123,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="clasaA.cpp" />
     <ClCompile Include="clasaHotel.cpp" />
     <ClCompile Include="clasaPetitie.cpp" />
     <ClCompile Include="clasaPlantatie.cpp" />
