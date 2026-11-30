@@ -24,5 +24,8 @@
     <ClCompile Include="clasaPetitie.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="clasaHotel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
